@@ -37,7 +37,7 @@
     "url": "https://github.com/strues/boldr/issues"
   },
   "devDependencies": {
-    "codecov": "2.3.1",
+    "codecov": "3.7.1",
     "commitizen": "2.9.6",
     "cross-env": "5.1.0",
     "cz-emoji": "1.0.0",
@@ -54,8 +54,8 @@
     "lint-staged": "4.3.0",
     "prettier": "1.7.4",
     "rimraf": "2.6.2",
-    "semver": "5.4.1",
-    "shelljs": "0.7.8"
+    "semver": "5.7.2",
+    "shelljs": "0.8.5"
   },
   "config": {
     "commitizen": {
