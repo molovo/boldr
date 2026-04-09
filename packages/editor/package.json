@@ -45,7 +45,7 @@
     "classnames": "2.2.5",
     "draft-convert": "^2.0.0",
     "draft-js": "0.10.3",
-    "immutable": "^3.8.2",
+    "immutable": "^3.8.3",
     "prop-types": "^15.6.0"
   },
   "devDependencies": {
